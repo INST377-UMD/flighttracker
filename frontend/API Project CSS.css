@@ -359,3 +359,73 @@ body {
 #reliabilityResults h2 {
     text-align: center;
 }
+
+.About-Box {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 30px;
+
+    background-color: dimgray;
+    color: white;
+
+    border: 3px ridge white;
+    border-radius: 12px;
+
+    padding: 25px;
+    margin: 40px auto;
+
+    width: 85%;
+    box-sizing: border-box;
+
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.About-Text {
+    flex: 2;
+    text-align: left;
+}
+
+.About-Text ul {
+    padding-left: 40px;
+    margin-left: 0;
+    text-align: left;
+    line-height: 1.8;
+    list-style-position: outside;
+}
+
+.About-Text h2 {
+    margin-left: 0;
+}
+
+.About-Text li {
+    margin-bottom: 10px;
+}
+
+.About-Image {
+    flex: 1;
+    text-align: center;
+}
+
+.About-Image img {
+    width: 100%;
+    max-width: 300px;
+    height: auto;
+    border-radius: 10px;
+    object-fit: cover;
+}
+
+@media (max-width: 700px) {
+    .About-Box {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .About-Text {
+        text-align: center;
+    }
+
+    .About-Image img {
+        max-width: 100%;
+    }
+}
